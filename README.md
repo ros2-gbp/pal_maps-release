@@ -1,3 +1,26 @@
+## pal_maps (humble) - 0.6.0-1
+
+The packages in the `pal_maps` repository were released into the `humble` distro by running `/usr/bin/bloom-release --track humble --rosdistro humble -y pal_maps` on `Tue, 23 Jun 2026 10:59:12 -0000`
+
+The `pal_maps` package was released.
+
+Version of package(s) in repository `pal_maps`:
+
+- upstream repository: https://github.com/pal-robotics/pal_maps.git
+- release repository: https://github.com/ros2-gbp/pal_maps-release.git
+- rosdistro version: `0.5.0-1`
+- old version: `0.5.0-1`
+- new version: `0.6.0-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.3`
+- catkin_pkg version: `1.1.0`
+- rosdep version: `0.26.0`
+- rosdistro version: `1.0.1`
+- vcstools version: `0.1.42`
+
+
 ## pal_maps (humble) - 0.5.0-1
 
 The packages in the `pal_maps` repository were released into the `humble` distro by running `/usr/bin/bloom-release --track humble --rosdistro humble pal_maps -y` on `Wed, 11 Feb 2026 08:09:58 -0000`
