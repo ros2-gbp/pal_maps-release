@@ -1,0 +1,94 @@
+ros-humble-pal-maps (0.6.0-1jammy) jammy; urgency=high
+
+  * adding navigation gym map
+  * Contributors: martinaannicelli
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Mon, 18 May 2026 00:00:00 -0000
+
+ros-humble-pal-maps (0.5.0-1jammy) jammy; urgency=high
+
+  * renamed to map
+  * maps for corridor world
+  * Contributors: andreacapodacqua
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Wed, 17 Dec 2025 00:00:00 -0000
+
+ros-humble-pal-maps (0.4.0-1jammy) jammy; urgency=high
+
+  * updated 7th floor map
+  * Contributors: antoniobrandi
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Mon, 01 Dec 2025 00:00:00 -0000
+
+ros-humble-pal-maps (0.3.0-1jammy) jammy; urgency=high
+
+  * added home map
+  * Contributors: martinaannicelli
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Mon, 01 Dec 2025 00:00:00 -0000
+
+ros-humble-pal-maps (0.2.0-1jammy) jammy; urgency=high
+
+  * fix pgm names
+  * added maps for new controller server tests worlds
+  * Contributors: martinaannicelli
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Wed, 05 Nov 2025 00:00:00 -0000
+
+ros-humble-pal-maps (0.1.0-1jammy) jammy; urgency=high
+
+  * changed to roscon_es_25
+  * adde rando_actors map
+  * Contributors: andreacapodacqua
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Mon, 27 Oct 2025 00:00:00 -0000
+
+ros-humble-pal-maps (0.0.5-1jammy) jammy; urgency=high
+
+  * Merge branch 'man/feat/w' into 'humble-devel'
+    added willow garage
+    See merge request navigation/pal_maps!5
+  * added willow garage
+  * Contributors: andreacapodacqua, martinaannicelli
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Thu, 31 Oct 2024 00:00:00 -0000
+
+ros-humble-pal-maps (0.0.4-1jammy) jammy; urgency=high
+
+  * Merge branch 'abr/fix/map-name' into 'humble-devel'
+    renamed pal office map
+    See merge request navigation/pal_maps!3
+  * renamed pal office map
+  * Contributors: antoniobrandi
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Tue, 25 Jun 2024 00:00:00 -0000
+
+ros-humble-pal-maps (0.0.3-1jammy) jammy; urgency=high
+
+  * Merge branch 'man/hospital-maps' into 'humble-devel'
+    added hospital two floors maps
+    See merge request navigation/pal_maps!1
+  * added hospital and hospital_with_aruco maps
+  * added hospital_two_floors_with_aruco map
+  * Delete map.yaml
+  * Delete map.pgm
+  * added hospital two floors maps
+  * Contributors: antoniobrandi, martinaannicelli
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Tue, 30 Apr 2024 00:00:00 -0000
+
+ros-humble-pal-maps (0.0.2-1jammy) jammy; urgency=high
+
+  * license and contributing
+  * Contributors: antoniobrandi
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Thu, 25 Apr 2024 00:00:00 -0000
+
+ros-humble-pal-maps (0.0.1-1jammy) jammy; urgency=high
+
+  * initial commit
+  * Contributors: antoniobrandi
+
+ -- "Antonio Brandi" <antonio.brandi@pal-robotics.com>  Wed, 24 Apr 2024 00:00:00 -0000
+
+
